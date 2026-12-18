@@ -1,0 +1,2 @@
+# ByteZeroOS
+Um sistema operacional 
